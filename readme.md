@@ -46,4 +46,117 @@ Currently working with **.NET development and application support**, while expan
 ### Python & AI — Currently Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+
+---
+
+## 💼 Featured Projects
+
+### 🤖 AI & Chatbot Applications
+
+| Project | Repository |
+|---|---|
+| AMMU CHAT | [View Repository](https://github.com/mukeshmoni/AMMU-CHAT) |
+| Laura Chatbot | [View Repository](https://github.com/mukeshmoni/Laurachatbot) |
+| Chat With Notes (Gemini) | [View Repository](https://github.com/mukeshmoni/chat-with-notes-gemini) |
+| Resume Analyzer Bot | [View Repository](https://github.com/mukeshmoni/resume-analyser-bot) |
+
+### 🧠 AI & Productivity Tools
+
+| Project | Repository |
+|---|---|
+| AI Invoice Management | [View Repository](https://github.com/mukeshmoni/ai-invoicr-managent) |
+| Resume Bullet Enhancer | [View Repository](https://github.com/mukeshmoni/resume-bullet-enhancer2) |
+| Image-Based OCR Prediction | [View Repository](https://github.com/mukeshmoni/Image-Based-OCR-Prediction-System) |
+
+### 💻 Full Stack & Web Applications
+
+| Project | Repository |
+|---|---|
+| Sai Catering | [View Repository](https://github.com/mukeshmoni/Catering_Service) |
+| LMS Clone | [View Repository](https://github.com/mukeshmoni/lms-clone) |
+| NITTTR Website | [View Repository](https://github.com/mukeshmoni/nitttr-upadated-website2.o) |
+| Cloudy Music | [View Repository](https://github.com/mukeshmoni/cloudy-music) |
+| Gamify | [View Repository](https://github.com/mukeshmoni/gamify) |
+
+### 🔧 Other Projects
+
+- [ExtraPlugin](https://github.com/mukeshmoni/ExtraPlugin)
+- [IBM Project 4170](https://github.com/mukeshmoni/IBM-Project-4170-1658722707)
+
+---
+
+## 🚧 Current Development
+
+### 🍽️ Sai Catering — Full Stack Application
+
+A catering management platform designed to simplify customer ordering and business operations.
+
+**Technology Stack**
+
+- Frontend: React, TanStack Start
+- Backend: ASP.NET Core Web API
+- Database: SQL Server
+
+**Planned Features**
+
+- OTP-based customer login.
+- Online order management.
+- Admin dashboard.
+- Email and WhatsApp notifications.
+- Billing and analytics.
+- Inventory management.
+- Staff attendance and wage management.
+
+---
+
+## 📚 Learning & Continuous Improvement
+
+- Data Science and Python fundamentals.
+- Machine Learning concepts and algorithms.
+- Generative AI and AI-powered applications.
+- Full Stack application development.
+- Backend API development and database optimization.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mukeshmoni&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshmoni&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mukeshmoni&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity" />
+</p>
+
+---
+
+## 🎯 My Goals
+
+- Build production-ready full-stack applications.
+- Strengthen backend and database development.
+- Develop practical Python projects.
+- Learn Machine Learning and AI Engineering.
+- Build and deploy AI-powered applications.
+- Contribute to open-source projects.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/mukeshmoni">
+    <img src="https://img.shields.io/badge/GitHub-mukeshmoni-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Learn continuously. Build practically. Solve real-world problems.</i>
+</p>
