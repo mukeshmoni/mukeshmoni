@@ -127,6 +127,63 @@ A catering management platform designed to simplify customer ordering and busine
 
 ---
 
+
+
+<section id="github-projects">
+  <h2>🚀 My GitHub Projects</h2>
+  <div id="repo-list">Loading projects...</div>
+</section>
+
+<script>
+const username = "mukeshmoni";
+
+async function loadRepositories() {
+  const container = document.getElementById("repo-list");
+
+  try {
+    const response = await fetch(
+      `https://api.github.com/users/${username}/repos?per_page=100&sort=updated`
+    );
+
+    if (!response.ok) {
+      throw new Error("Unable to fetch repositories");
+    }
+
+    const repositories = await response.json();
+
+    const originalRepos = repositories
+      .filter(repo => !repo.fork)
+      .sort((a, b) =>
+        new Date(b.updated_at) - new Date(a.updated_at)
+      );
+
+    container.innerHTML = originalRepos.map(repo => `
+      <article class="repo-card">
+        <h3>
+          <a href="${repo.html_url}" target="_blank"
+             rel="noopener noreferrer">
+            ${repo.name}
+          </a>
+        </h3>
+
+        <p>${repo.description || "Description not added yet."}</p>
+
+        <p>
+          Language: ${repo.language || "Not specified"} |
+          ⭐ ${repo.stargazers_count} |
+          🍴 ${repo.forks_count}
+        </p>
+      </article>
+    `).join("");
+
+  } catch (error) {
+    container.textContent = error.message;
+  }
+}
+
+loadRepositories();
+</script>
+
 <p align="center">
   <i>"Learn continuously. Build practically. Solve real-world problems."</i>
 </p>
