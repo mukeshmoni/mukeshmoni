@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Mukesh babu
+# 👋 Hi, I'm Mukesh Babu
 
 ### .NET Developer | Full Stack Developer | Aspiring AI Engineer
 
@@ -50,13 +50,14 @@ Currently working with .NET development and application support while expanding 
 
 ## 💼 Featured Projects
 
-### 🧾 [AI Invoice Management System](https://github.com/mukeshmoni/ai-invoicr-managent)
+### 🧾 AI Invoice Management System
+
+[View Repository](https://github.com/mukeshmoni/ai-invoicr-managent)
 
 **Python | PDF Processing | OCR | Data Validation**
 
 An invoice processing automation project that extracts information from text-based and scanned PDF invoices.
 
-**Key Features**
 - Extract text from PDF invoices.
 - Process scanned invoices using OCR.
 - Extract invoice number, date, vendor, and amount.
@@ -64,7 +65,21 @@ An invoice processing automation project that extracts information from text-bas
 - Categorize invoices by vendor.
 - Generate structured CSV reports.
 
-**Technologies:** Python, pdfplumber, pdf2image, pytesseract, Pillow.
+### 🤖 AI Manager
+
+[View Repository](https://github.com/mukeshmoni/AI-MANAGER)
+
+**Python**
+
+A Python project repository containing source code, data, and output folders. Project functionality and documentation are being developed.
+
+### 📊 Dashboard
+
+[View Repository](https://github.com/mukeshmoni/DashBoard)
+
+**React | CSS**
+
+A frontend dashboard project.
 
 ---
 
@@ -90,14 +105,12 @@ A catering management platform designed to simplify customer ordering and busine
 
 ---
 
-## 📚 Currently Learning
+## 📚 Learning & Open Source
 
-- Python programming fundamentals.
-- Data Science and data analysis.
-- Machine Learning algorithms.
-- Generative AI and LLM applications.
-- REST API development and integration.
-- Full-stack application architecture.
+- [Data Science From Scratch](https://github.com/mukeshmoni/data-science-from-scratch)
+- [Canteen Management](https://github.com/mukeshmoni/Canteen-Management)
+- [Chatbot 2](https://github.com/mukeshmoni/chatbot2)
+- [Full Stack](https://github.com/mukeshmoni/full-stack)
 
 ---
 
@@ -107,6 +120,10 @@ A catering management platform designed to simplify customer ordering and busine
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=mukeshmoni&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshmoni&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
+
+### Contribution Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mukeshmoni&theme=tokyo-night&hide_border=true)
 
 ---
 
@@ -127,63 +144,7 @@ A catering management platform designed to simplify customer ordering and busine
 
 ---
 
-
-
-<section id="github-projects">
-  <h2>🚀 My GitHub Projects</h2>
-  <div id="repo-list">Loading projects...</div>
-</section>
-
-<script>
-const username = "mukeshmoni";
-
-async function loadRepositories() {
-  const container = document.getElementById("repo-list");
-
-  try {
-    const response = await fetch(
-      `https://api.github.com/users/${username}/repos?per_page=100&sort=updated`
-    );
-
-    if (!response.ok) {
-      throw new Error("Unable to fetch repositories");
-    }
-
-    const repositories = await response.json();
-
-    const originalRepos = repositories
-      .filter(repo => !repo.fork)
-      .sort((a, b) =>
-        new Date(b.updated_at) - new Date(a.updated_at)
-      );
-
-    container.innerHTML = originalRepos.map(repo => `
-      <article class="repo-card">
-        <h3>
-          <a href="${repo.html_url}" target="_blank"
-             rel="noopener noreferrer">
-            ${repo.name}
-          </a>
-        </h3>
-
-        <p>${repo.description || "Description not added yet."}</p>
-
-        <p>
-          Language: ${repo.language || "Not specified"} |
-          ⭐ ${repo.stargazers_count} |
-          🍴 ${repo.forks_count}
-        </p>
-      </article>
-    `).join("");
-
-  } catch (error) {
-    container.textContent = error.message;
-  }
-}
-
-loadRepositories();
-</script>
-
 <p align="center">
-  <i>"Learn continuously. Build practically. Solve real-world problems."</i>
+  <i>Learn continuously. Build practically. Solve real-world problems.</i>
 </p>
+
