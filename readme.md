@@ -2,175 +2,138 @@
 
 ### Full Stack Developer | .NET Developer | Aspiring AI Engineer
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Developing+with+.NET+%26+C%23;Exploring+Python+%26+Machine+Learning;Learning+to+Build+AI-Powered+Solutions" alt="Typing SVG" />
-</p>
+I build practical software applications, work with backend systems and databases, and explore ways to integrate Artificial Intelligence into real-world applications.
 
-<p align="center">
-  <a href="https://github.com/mukeshmoni">
-    <img src="https://img.shields.io/badge/GitHub-mukeshmoni-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+Currently working with .NET development and application support while expanding my skills in Python, Machine Learning and AI Engineering.
+
+
 
 ---
 
 ## 🚀 About Me
 
-I'm a software developer with hands-on experience in **.NET development and Application Support**, interested in building scalable full-stack applications and intelligent software solutions.
-
-I enjoy solving real-world technical problems, working with databases, troubleshooting production applications, and developing practical projects.
-
-- 💻 Working with C#, ASP.NET and SQL Server.
-- 🌐 Exploring modern frontend development with React and TypeScript.
-- 🐍 Learning Python and Machine Learning.
-- 🤖 Exploring Artificial Intelligence and Generative AI.
-- 🔧 Interested in backend development, REST APIs and database optimization.
-- 🎯 Long-term goal: Become a Full Stack Engineer with AI Engineering expertise.
-
-**My approach:** Learn by building, solve real problems, and continuously improve.
+- 💻 Hands-on experience in C# and .NET development.
+- 🔧 Application Support and production troubleshooting.
+- 🗄️ Working with SQL Server, SQL queries and stored procedures.
+- 🌐 Exploring full-stack development using React and TypeScript.
+- 🐍 Building practical projects using Python.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
+- 🎯 Career goal: Grow into a Full Stack Engineer with AI Engineering expertise.
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
-### Backend Development
+### Backend
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" />
-</p>
 
-### Frontend Development
+\
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
 
-### Database & Development Tools
+### Frontend
 
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
 
-### AI & Machine Learning — Currently Learning
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
-</p>
+
+\
+
+
+### Database & Tools
+
+
+
+\
+
+
+### Python & AI — Growing Skills
+
+
+\
+
 
 ---
 
-## 💼 Professional Experience
+## 💼 Featured Projects
 
-### .NET Development & Application Support
+### 1. 🧾 AI Invoice Management System
 
-- Supporting enterprise web applications.
-- Troubleshooting application and production issues.
-- Working with SQL queries and stored procedures.
-- Understanding application workflows and database relationships.
-- Working with ASP.NET and C# application code.
-- Investigating user access, role mapping and application functionality issues.
+**Python | PDF Processing | OCR | Data Validation**
+
+An invoice processing automation project that extracts information from text-based and scanned PDF invoices.
+
+**Key Features:**
+
+- Extract text from PDF invoices.
+- Process scanned invoices using OCR.
+- Extract invoice number, date, vendor and amount.
+- Validate extracted information.
+- Categorize invoices by vendor.
+- Generate structured CSV reports.
+
+**Technologies:** Python, pdfplumber, pdf2image, pytesseract, Pillow.
+
+
 
 ---
 
-## 🚀 Featured Projects
+## 🚧 Projects in Progress
 
-### 🍽️ Sai Catering — Full Stack Application
+### Sai Catering — Full Stack Application
 
-**Status:** In Development
+A catering management platform designed to simplify customer ordering and business operations.
 
-A full-stack catering management application designed to simplify customer orders and business operations.
+**Planned Technology Stack:**
 
-**Technology Stack:**
 - Frontend: React, TanStack Start
 - Backend: ASP.NET Core Web API
 - Database: SQL Server
 
 **Planned Features:**
-- OTP-based customer authentication.
-- Online catering order management.
+
+- OTP-based customer login.
+- Online order management.
 - Admin dashboard.
-- Email and WhatsApp order notifications.
-- Billing and sales analytics.
+- Email and WhatsApp notifications.
+- Billing and analytics.
 - Inventory management.
 - Staff attendance and wage management.
 
 ---
 
-### 🤖 AI & Machine Learning Projects
+## 📚 Currently Learning
 
-**Status:** Learning and Building
-
-Currently developing practical knowledge in Python, data science, machine learning and AI-powered applications.
-
-Future project areas:
-- Python automation.
-- Data analysis applications.
-- Machine learning prediction models.
-- AI-powered web applications.
-- Generative AI integrations.
-
----
-
-## 📚 Current Learning Roadmap
-
-| Area | Focus |
-|---|---|
-| Full Stack | React, TypeScript, ASP.NET Core |
-| Backend | REST APIs, Authentication, Architecture |
-| Database | SQL, Query Optimization |
-| Python | Programming Fundamentals |
-| Data Science | NumPy, Pandas, Data Analysis |
-| Machine Learning | Algorithms, Model Training |
-| AI Engineering | LLMs, APIs, RAG and AI Integration |
+- Python programming fundamentals.
+- Data Science and data analysis.
+- Machine Learning algorithms.
+- Generative AI and LLM applications.
+- REST API development and integration.
+- Full-stack application architecture.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mukeshmoni&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshmoni&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mukeshmoni&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mukeshmoni&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mukeshmoni\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshmoni&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mukeshmoni\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 🎯 2027 Goals
+## 🎯 My Goals
 
-- [ ] Strengthen C# and ASP.NET Core development.
-- [ ] Build and deploy full-stack applications.
-- [ ] Complete Python fundamentals.
-- [ ] Learn Data Science and Machine Learning.
-- [ ] Build practical AI-powered projects.
-- [ ] Develop a strong GitHub project portfolio.
-- [ ] Progress towards an AI Engineering career.
+- Build production-ready full-stack applications.
+- Strengthen backend and database development.
+- Develop practical Python projects.
+- Learn Machine Learning and AI Engineering.
+- Build and deploy AI-powered applications.
+- Maintain a strong open-source project portfolio.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/mukeshmoni">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
 
-<p align="center">
-  <i>"Building today, learning every day, and engineering a better tomorrow."</i>
-</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Learn continuously. Build practically. Solve real-world problems."\</i>
+\</p>
